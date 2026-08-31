@@ -1,0 +1,157 @@
+{
+  "0": {
+    "id": "c582f630-3560-4d9c-bf3a-7c6e01249c56",
+    "title": "fdf",
+    "message": "fddf",
+    "severity": "info",
+    "geoFilter": null,
+    "driverFilter": {
+      "driverIds": [
+        "4f47d3b4-d25b-4483-813e-0de52ede77ac"
+      ]
+    },
+    "totalSent": 0,
+    "createdByUserId": "f747e333-5220-4197-be62-51c94714ebf2",
+    "createdAt": "2026-08-17T19:57:32.970Z",
+    "stats": {
+      "sent": 0,
+      "received": 0,
+      "read": 0
+    }
+  },
+  "1": {
+    "id": "ef1b5255-5ebe-43d7-9db0-b2e03bf9661f",
+    "title": "gf",
+    "message": "fg",
+    "severity": "info",
+    "geoFilter": null,
+    "driverFilter": {
+      "driverIds": [
+        "4f47d3b4-d25b-4483-813e-0de52ede77ac"
+      ]
+    },
+    "totalSent": 0,
+    "createdByUserId": "f747e333-5220-4197-be62-51c94714ebf2",
+    "createdAt": "2026-08-17T19:56:33.678Z",
+    "stats": {
+      "sent": 0,
+      "received": 0,
+      "read": 0
+    }
+  },
+  "2": {
+    "id": "b166f28e-783b-426e-b10e-53476217e559",
+    "title": "tes",
+    "message": "tes",
+    "severity": "info",
+    "geoFilter": null,
+    "driverFilter": {
+      "driverIds": [
+        "4f47d3b4-d25b-4483-813e-0de52ede77ac"
+      ]
+    },
+    "totalSent": 0,
+    "createdByUserId": "f747e333-5220-4197-be62-51c94714ebf2",
+    "createdAt": "2026-08-17T19:49:20.061Z",
+    "stats": {
+      "sent": 0,
+      "received": 0,
+      "read": 0
+    }
+  },
+  "3": {
+    "id": "dacd3764-4d0f-45e9-bb75-ad7fa3352d11",
+    "title": "testeee",
+    "message": "testeee",
+    "severity": "info",
+    "geoFilter": null,
+    "driverFilter": {
+      "driverIds": [
+        "4f47d3b4-d25b-4483-813e-0de52ede77ac",
+        "a1ee5ba2-0fcd-4aac-b698-351d852a621c"
+      ]
+    },
+    "totalSent": 0,
+    "createdByUserId": "f747e333-5220-4197-be62-51c94714ebf2",
+    "createdAt": "2026-08-17T19:43:54.180Z",
+    "stats": {
+      "sent": 0,
+      "received": 0,
+      "read": 0
+    }
+  },
+  "4": {
+    "id": "6b9d22bf-3600-46b7-80c4-0cb653e34b21",
+    "title": "teste",
+    "message": "teste",
+    "severity": "info",
+    "geoFilter": null,
+    "driverFilter": {
+      "driverIds": [
+        "4f47d3b4-d25b-4483-813e-0de52ede77ac",
+        "b846e33c-9f2a-4682-89b5-69238e049a9d",
+        "a1ee5ba2-0fcd-4aac-b698-351d852a621c"
+      ]
+    },
+    "totalSent": 0,
+    "createdByUserId": "f747e333-5220-4197-be62-51c94714ebf2",
+    "createdAt": "2026-08-17T19:42:48.189Z",
+    "stats": {
+      "sent": 0,
+      "received": 0,
+      "read": 0
+    }
+  },
+  "5": {
+    "id": "18b19c21-8aea-4c5f-a7a3-6418a262346c",
+    "title": "teste",
+    "message": "teste",
+    "severity": "info",
+    "geoFilter": null,
+    "driverFilter": {
+      "driverIds": [
+        "a1ee5ba2-0fcd-4aac-b698-351d852a621c"
+      ]
+    },
+    "totalSent": 1,
+    "createdByUserId": "f747e333-5220-4197-be62-51c94714ebf2",
+    "createdAt": "2026-07-23T20:33:44.070Z",
+    "stats": {
+      "sent": 1,
+      "received": 0,
+      "read": 0
+    }
+  },
+  "6": {
+    "id": "806d8d15-3196-4376-b28d-8c3edf212a2a",
+    "title": "OTD - Teste notificação",
+    "message": "Teste de notificação em ambiente de produção",
+    "severity": "info",
+    "geoFilter": null,
+    "driverFilter": null,
+    "totalSent": 3,
+    "createdByUserId": "f747e333-5220-4197-be62-51c94714ebf2",
+    "createdAt": "2026-06-28T17:29:33.426Z",
+    "stats": {
+      "sent": 3,
+      "received": 0,
+      "read": 0
+    }
+  },
+  "7": {
+    "id": "b5b41634-d229-4818-a423-5fecaf277040",
+    "title": "Teste Notificação",
+    "message": "Teste de notificação em ambiente produtivo.",
+    "severity": "info",
+    "geoFilter": null,
+    "driverFilter": null,
+    "totalSent": 1,
+    "createdByUserId": "f747e333-5220-4197-be62-51c94714ebf2",
+    "createdAt": "2026-06-28T17:28:42.808Z",
+    "stats": {
+      "sent": 1,
+      "received": 0,
+      "read": 0
+    }
+  }
+}
